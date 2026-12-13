@@ -1,0 +1,44 @@
+# Environment & secrets (anti-leak guard)
+.env
+.env.*
+*.env
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.secret
+*.pat
+secrets.*
+credentials*.json
+*token*.json
+.npmrc
+.netrc
+
+# Antigravity local user config & runtime data
+config.json
+prefs.json
+plugin_data/
+usage-history-cache.json
+quota-samples.json
+*.bak
+*.backup
+
+# Dependencies, builds & archives
+node_modules/
+dist/
+build/
+*.zip
+*.tgz
+*.tar.gz
+
+# Logs, temp & OS/editor junk
+*.log
+*.tmp
+tmp/
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/

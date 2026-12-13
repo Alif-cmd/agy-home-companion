@@ -1,0 +1,26 @@
+{
+  "command": "node",
+  "args": [
+    "main.mjs"
+  ],
+  "env": {
+    "AGY_HOME_COMPANION_VERSION": "2.5.2"
+  },
+  "restart_policy": "always",
+  "display_name": "Home Companion",
+  "description": "Native-themed New Conversation stats card and Gemini pixel cat composer mascot.",
+  "has_web_ui": true,
+  "agent_permissions": {
+    "allows_user_interactions": false
+  },
+  "ui_config": {
+    "display_name": "Home Companion",
+    "views": [
+      {
+        "path": "/",
+        "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE",
+        "title": "Home Companion"
+      }
+    ]
+  }
+}
