@@ -4,6 +4,78 @@ Lightweight, native-themed standalone companion plugin for **Google Antigravity 
 
 Designed to sit cleanly alongside `agy-powertools` with **zero npm dependencies**, **zero binary patching**, and **100% native host theme inheritance**.
 
+## Gemini Cat Animation Showcase
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="assets/anim-typing.gif" width="192" alt="Live Typing Companion" /><br />
+      <strong>Live Typing</strong><br />
+      <sub>Taps mini laptop as you type</sub>
+    </td>
+    <td align="center">
+      <img src="assets/anim-draft.gif" width="192" alt="Draft Standby" /><br />
+      <strong>Draft Standby</strong><br />
+      <sub>Stays at open laptop while draft exists</sub>
+    </td>
+    <td align="center">
+      <img src="assets/anim-coding.gif" width="192" alt="Desktop Coding" /><br />
+      <strong>Agent Coding</strong><br />
+      <sub>Monitor + keyboard coding while working</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="assets/anim-celebrate.gif" width="192" alt="Task Complete" /><br />
+      <strong>Task Complete</strong><br />
+      <sub>Celebrates with chime &amp; check badge</sub>
+    </td>
+    <td align="center">
+      <img src="assets/anim-approval.gif" width="192" alt="Approval Alert" /><br />
+      <strong>Approval Alert</strong><br />
+      <sub>Flags pending tool/command approvals</sub>
+    </td>
+    <td align="center">
+      <img src="assets/anim-sleep.gif" width="192" alt="Sleeping" /><br />
+      <strong>Sleeping (AFK)</strong><br />
+      <sub>Cozy loaf + nightcap after idle</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="assets/anim-pet.gif" width="192" alt="Pet & Tickle" /><br />
+      <strong>Pet &amp; Tickle</strong><br />
+      <sub>Click left/right to wink, double-tap to tickle</sub>
+    </td>
+    <td align="center">
+      <img src="assets/anim-roam.gif" width="192" alt="Auto-Roam Stroll" /><br />
+      <strong>Auto-Roam</strong><br />
+      <sub>Takes gentle strolls along the composer</sub>
+    </td>
+    <td align="center">
+      <img src="assets/anim-drag.gif" width="192" alt="Drag & Drop" /><br />
+      <strong>Drag &amp; Drop</strong><br />
+      <sub>Dangles mid-air, snaps to rim or drops freely</sub>
+    </td>
+  </tr>
+</table>
+
+## Mini Habitat Props
+
+Standalone desk prop fixed independently on the composer rim — auto-cycles by local time of day (**Coffee**, **Cactus**, **Lantern**, **Lamp**) or manually switched (**Candle**, **Crystal**), with live `0%–100%` horizontal positioning:
+
+<p align="center">
+  <img src="assets/anim-habitats.gif" width="672" alt="Mini Habitat Props: Coffee, Cactus, Lantern, Lamp, Candle, Crystal" />
+</p>
+
+## Home Companion Side Panel
+
+Configure every toggle, Tactile SFX volume, Mini Habitat style & live position slider, and optional custom greeting directly inside Antigravity's native Aux Pane:
+
+<p align="center">
+  <img src="assets/side-panel.png" width="420" alt="Agy Home Companion Side Panel Settings" />
+</p>
+
 ## Features
 
 - **New Conversation Overview Card**
@@ -15,8 +87,7 @@ Designed to sit cleanly alongside `agy-powertools` with **zero npm dependencies*
   - **Live Typing Companion**: whips out a tilted glowing mini laptop and taps along smoothly while you type in the composer; stays parked calmly at the open laptop while draft text remains; closes the laptop when cleared or submitted.
   - **Working & Idle Life**: alternates between laptop coding and desktop monitor coding while the agent works, celebrates completion, alerts on pending approvals, takes gentle composer-rim strolls (auto-roam), naps when AFK, and reacts to clicks/tickles/drag-and-drop with synthesized Web Audio tactile SFX.
 - **Decoupled Mini Habitat Prop**
-  - Standalone pixel desk prop fixed independently on the composer rim (auto-cycles by local time: Morning Coffee, Mini Cactus, Evening Lantern, Desk Lamp, plus Warm Candle & Prism Crystal).
-  - Positionable anywhere along the composer rim (`0%–100%`) from the **Home Companion** Aux Pane panel.
+  - Standalone pixel desk prop fixed independently on the composer rim (auto-cycles by local time or manually set).
 
 ## Privacy & Safety
 
@@ -51,7 +122,6 @@ Then open **Plugins** in Antigravity (or restart Antigravity once) to load the *
 - **Double-tap quickly**: tickle giggle reaction
 - **Drag & drop**: pick up and drop on the composer rim, home card rim, or freely anywhere on screen
 - **Double-click**: snap back to default composer position
-- **Home Companion Panel** (Aux Pane): toggle Home Card, Mascot, Auto-Roam, Tactile SFX + volume, Mini Habitat style & live `0%–100%` position slider, and optional custom greeting name.
 
 ## License
 
