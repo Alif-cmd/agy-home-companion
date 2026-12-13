@@ -1,8 +1,9 @@
 {
   "name": "agy-home-companion",
   "displayName": "Agy Home Companion",
-  "version": "2.5.2",
+  "version": "2.5.3",
   "description": "Lightweight native-themed New Conversation overview card (stats, models, quotas, heatmap) and Gemini pixel cat mascot for Antigravity.",
+  "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "Toggle the Home Overview card or pixel cat mascot"
   ]

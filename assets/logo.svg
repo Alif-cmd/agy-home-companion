@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#13111E"/>
+      <stop offset="100%" stop-color="#1E1B33"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B6A7E6"/>
+      <stop offset="100%" stop-color="#735EB5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Native rounded dark card -->
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <rect x="8" y="8" width="112" height="112" rx="22" fill="none" stroke="url(#rim)" stroke-opacity="0.4" stroke-width="2"/>
+
+  <!-- Subtle floor shadow -->
+  <rect x="22" y="100" width="68" height="5" rx="2.5" fill="#090812" fill-opacity="0.55"/>
+
+  <!-- Classic Iconic Gemini Pixel Cat (crisp pixel grid, px = 4, ox = 20, oy = 38) -->
+  <g shape-rendering="crispEdges">
+    <!-- Mini golden Gemini pixel sparkle above head -->
+    <rect x="55" y="16" width="3" height="3" fill="#FACC15"/>
+    <rect x="52" y="19" width="3" height="3" fill="#FACC15"/>
+    <rect x="55" y="19" width="3" height="3" fill="#F5F7FF"/>
+    <rect x="58" y="19" width="3" height="3" fill="#FACC15"/>
+    <rect x="49" y="22" width="3" height="3" fill="#FACC15"/>
+    <rect x="52" y="22" width="9" height="3" fill="#F5F7FF"/>
+    <rect x="61" y="22" width="3" height="3" fill="#FACC15"/>
+    <rect x="52" y="25" width="3" height="3" fill="#FACC15"/>
+    <rect x="55" y="25" width="3" height="3" fill="#F5F7FF"/>
+    <rect x="58" y="25" width="3" height="3" fill="#FACC15"/>
+    <rect x="55" y="28" width="3" height="3" fill="#FACC15"/>
+
+    <!-- Ears (stand) -->
+    <rect x="20" y="38" width="4" height="4" fill="#947FD6"/>
+    <rect x="88" y="38" width="4" height="4" fill="#947FD6"/>
+    <rect x="20" y="42" width="8" height="4" fill="#947FD6"/>
+    <rect x="84" y="42" width="8" height="4" fill="#947FD6"/>
+    <rect x="20" y="46" width="12" height="4" fill="#947FD6"/>
+    <rect x="80" y="46" width="12" height="4" fill="#947FD6"/>
+
+    <!-- Body (18x10) -->
+    <rect x="20" y="50" width="72" height="40" fill="#947FD6"/>
+
+    <!-- Eyes (crisp 2x3) -->
+    <rect x="36" y="58" width="8" height="12" fill="#141418"/>
+    <rect x="68" y="58" width="8" height="12" fill="#141418"/>
+
+    <!-- Paws upper -->
+    <rect x="24" y="90" width="8" height="8" fill="#947FD6"/>
+    <rect x="36" y="90" width="8" height="8" fill="#947FD6"/>
+    <rect x="68" y="90" width="8" height="8" fill="#947FD6"/>
+    <rect x="80" y="90" width="8" height="8" fill="#947FD6"/>
+
+    <!-- Paw tips -->
+    <rect x="24" y="98" width="8" height="4" fill="#735EB5"/>
+    <rect x="36" y="98" width="8" height="4" fill="#735EB5"/>
+    <rect x="68" y="98" width="8" height="4" fill="#735EB5"/>
+    <rect x="80" y="98" width="8" height="4" fill="#735EB5"/>
+
+    <!-- Tail (flush right edge) -->
+    <rect x="92" y="82" width="8" height="8" fill="#735EB5"/>
+    <rect x="96" y="78" width="8" height="8" fill="#947FD6"/>
+    <rect x="100" y="74" width="8" height="8" fill="#947FD6"/>
+    <rect x="100" y="66" width="8" height="8" fill="#947FD6"/>
+    <rect x="100" y="62" width="8" height="8" fill="#947FD6"/>
+    <rect x="96" y="54" width="8" height="8" fill="#947FD6"/>
+  </g>
+</svg>
