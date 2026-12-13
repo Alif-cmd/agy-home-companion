@@ -123,6 +123,14 @@ Then open **Plugins** in Antigravity (or restart Antigravity once) to load the *
 - **Drag & drop**: pick up and drop on the composer rim, home card rim, or freely anywhere on screen
 - **Double-click**: snap back to default composer position
 
+## Inspiration & Credits
+
+This plugin is an independent, clean-room implementation built from scratch for Google Antigravity 2.0, inspired by awesome community projects:
+
+- **agy-powertools** — Community Extension scoping pattern (`data-agy-ext-root`) and local usage/quota cache format.
+- **Obsidian Prism** — inspiration for the New Conversation overview card layout and composer pixel mascot concept.
+- **dsh-go (Deepy)** — inspiration for pixel coding props, status badges, and lively companion personality.
+
 ## License
 
 MIT
